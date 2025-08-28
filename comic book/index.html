@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+    <script src = "script.js"></script>
+</head>
+<body>
+    <a-scene background = "color: #9d9101">
+        <a-assets>
+            <img src = "page 1.jpg" id  = "page1">
+            <img src = "page 2.jpg" id = "page2">
+            <img src = "page 3.jpg" id = "page3">
+            <img src = "page 4.jpg" id = "page4">
+            <img src = "page 5.jpg" id = "page5">
+        </a-assets>
+        <a-entity layer = "src: #page1; height: 3; width: 3;" position = "0 2 -2.5" flip></a-entity>
+        <a-camera wasd-controls-enabled = "false"></a-camera>
+    </a-scene>
+</body>
+</html>
